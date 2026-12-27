@@ -1,0 +1,11 @@
+体感切水果 · 玩家使用说明
+==========================
+
+【方式一：在线部署（推荐给所有玩家）】
+直接把 index.html 上传到任意支持 HTTPS 的静态网页托管平台（如 GitHub Pages、Vercel、Netlify、Cloudflare Pages 等），
+把网址发给玩家，打开浏览器允许摄像头权限即可直接玩！
+
+【方式二：发给 Windows 玩家本地运行】
+1. 把整个文件夹发给玩家；
+2. 玩家直接双击 index.html（Chrome / Edge 浏览器），或双击「双击开始游戏.bat」即可开玩。
+   （注：首次加载需要联网下载 Google MediaPipe AI 姿态识别模型，加载完成后即可流畅游玩。）
